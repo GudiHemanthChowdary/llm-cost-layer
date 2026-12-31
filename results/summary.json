@@ -1,0 +1,53 @@
+{
+  "requests": 108,
+  "cache_hits": 40,
+  "cache_hit_rate": 0.37037037037037035,
+  "cache_by_stage": {
+    "near": 24,
+    "normalized": 10,
+    "exact": 6
+  },
+  "cache_wrong_hits": 0,
+  "misses": 68,
+  "tokens_in_before_misses": 38635,
+  "tokens_in_after_misses": 32756,
+  "input_token_reduction": 0.15216772356671412,
+  "system_tokens_before": 32504,
+  "system_tokens_after": 26656,
+  "system_reduction": 0.1799163179916318,
+  "trim_by_rule": {
+    "rewrite_verbose_phrases": 1904,
+    "cap_few_shot_examples": 3740,
+    "drop_duplicate_sentences": 204,
+    "user_collapse_whitespace": 31
+  },
+  "routing_split": {
+    "gpt-6.2-sol": 19,
+    "gpt-6-luna": 49
+  },
+  "cheap_share_of_misses": 0.7205882352941176,
+  "cost_always_expensive": 0.29400399999999993,
+  "cost_always_cheap": 0.014700200000000002,
+  "cost_layer": 0.055012700000000005,
+  "saved_vs_expensive": 0.23899129999999993,
+  "saved_vs_expensive_pct": 0.8128845185779785,
+  "saved_vs_cheap_pct": -2.742309628440429,
+  "saved_inr": 22.388704983999997,
+  "output_tokens": 10720,
+  "routing_evaluated": 68,
+  "routing_confusion": {
+    "tp": 19,
+    "fp": 0,
+    "tn": 44,
+    "fn": 5
+  },
+  "routing_accuracy": 0.9264705882352942,
+  "hard_recall": 0.7916666666666666,
+  "hard_precision": 1.0,
+  "hard_sent_to_cheap": 5,
+  "easy_sent_to_expensive": 0,
+  "oracle_cost_usd": 0.06647350000000002,
+  "routing_regret_usd": -0.011460800000000014,
+  "labels_hard": 24,
+  "labels_easy": 44
+}

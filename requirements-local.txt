@@ -1,0 +1,5 @@
+# Only needed if you want to run the model locally instead of replaying the
+# recorded answers. CPU-only torch keeps the download near 200 MB.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40

@@ -1,0 +1,68 @@
+{"id": "p01", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p02", "difficulty": "easy", "reason": "single definition"}
+{"id": "p03", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p04", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p05", "difficulty": "easy", "reason": "list of titles from general knowledge"}
+{"id": "p06", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p07", "difficulty": "hard", "reason": "multi-step arithmetic across three people"}
+{"id": "p08", "difficulty": "hard", "reason": "advice that needs a cost and effort tradeoff"}
+{"id": "p09", "difficulty": "hard", "reason": "open-ended planning, no single right answer"}
+{"id": "p10", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p11", "difficulty": "easy", "reason": "short two-sided comparison"}
+{"id": "p12", "difficulty": "easy", "reason": "opinion with a one-line answer"}
+{"id": "p13", "difficulty": "easy", "reason": "one fact, stated in the context"}
+{"id": "p14", "difficulty": "easy", "reason": "one yes/no fact, stated in the context"}
+{"id": "p15", "difficulty": "easy", "reason": "two facts, both stated directly"}
+{"id": "p16", "difficulty": "easy", "reason": "one fact, stated in the context"}
+{"id": "p17", "difficulty": "easy", "reason": "two facts, both stated directly"}
+{"id": "p18", "difficulty": "easy", "reason": "one date, stated in the context"}
+{"id": "p19", "difficulty": "easy", "reason": "one name, stated in the context"}
+{"id": "p20", "difficulty": "hard", "reason": "three linked questions over a long passage"}
+{"id": "p21", "difficulty": "easy", "reason": "single factual lookup"}
+{"id": "p22", "difficulty": "easy", "reason": "short advice list"}
+{"id": "p23", "difficulty": "easy", "reason": "list from general knowledge"}
+{"id": "p24", "difficulty": "easy", "reason": "list from general knowledge"}
+{"id": "p25", "difficulty": "easy", "reason": "list of characteristics"}
+{"id": "p26", "difficulty": "easy", "reason": "classify five well-known items"}
+{"id": "p27", "difficulty": "easy", "reason": "classify two well-known characters"}
+{"id": "p28", "difficulty": "easy", "reason": "classify two instruments"}
+{"id": "p29", "difficulty": "easy", "reason": "classify seven well-known places"}
+{"id": "p30", "difficulty": "easy", "reason": "classify two instruments"}
+{"id": "p31", "difficulty": "easy", "reason": "extraction from a short context"}
+{"id": "p32", "difficulty": "easy", "reason": "definition, given in the context"}
+{"id": "p33", "difficulty": "easy", "reason": "one date from a passage"}
+{"id": "p34", "difficulty": "hard", "reason": "find every date in a long passage and format each one"}
+{"id": "p35", "difficulty": "easy", "reason": "opinion essay, one argument"}
+{"id": "p36", "difficulty": "hard", "reason": "story that must satisfy a required structure"}
+{"id": "p37", "difficulty": "easy", "reason": "short humorous rant"}
+{"id": "p38", "difficulty": "easy", "reason": "short dialogue scene"}
+{"id": "p39", "difficulty": "easy", "reason": "one fact, stated in the document"}
+{"id": "p40", "difficulty": "easy", "reason": "summary of a short biography"}
+{"id": "p41", "difficulty": "easy", "reason": "summary of a short document"}
+{"id": "p42", "difficulty": "easy", "reason": "definition, given in the document"}
+{"id": "p43", "difficulty": "easy", "reason": "list extraction from a document"}
+{"id": "p44", "difficulty": "easy", "reason": "one number, stated in the document"}
+{"id": "p45", "difficulty": "easy", "reason": "list of five items, stated in the document"}
+{"id": "p46", "difficulty": "easy", "reason": "summary of a short document"}
+{"id": "p47", "difficulty": "easy", "reason": "bullet points from a document"}
+{"id": "p48", "difficulty": "easy", "reason": "one place, stated in the document"}
+{"id": "p49", "difficulty": "easy", "reason": "one description, stated in the document"}
+{"id": "p50", "difficulty": "easy", "reason": "list, stated in the document"}
+{"id": "p51", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p52", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p53", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p54", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p55", "difficulty": "hard", "reason": "multi-step fraction word problem"}
+{"id": "p56", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p57", "difficulty": "hard", "reason": "multi-step fraction word problem"}
+{"id": "p58", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p59", "difficulty": "hard", "reason": "reverse percentage word problem"}
+{"id": "p60", "difficulty": "hard", "reason": "multi-step percentage word problem"}
+{"id": "p61", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p62", "difficulty": "hard", "reason": "multi-step arithmetic word problem"}
+{"id": "p63", "difficulty": "hard", "reason": "multi-step percentage and fee word problem"}
+{"id": "p64", "difficulty": "hard", "reason": "multi-step unit arithmetic word problem"}
+{"id": "p65", "difficulty": "hard", "reason": "relative ages, two-step arithmetic"}
+{"id": "p66", "difficulty": "hard", "reason": "probability reasoning in two steps"}
+{"id": "p67", "difficulty": "hard", "reason": "multi-step price arithmetic"}
+{"id": "p68", "difficulty": "hard", "reason": "multi-step subtraction word problem"}
